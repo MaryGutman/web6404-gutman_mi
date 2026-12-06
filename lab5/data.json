@@ -1,0 +1,43 @@
+{
+  "/albums": {
+    "get": {
+      "data": [
+        {
+          "title": "Bleach",
+          "year": 1989,
+          "label": "Sub Pop",
+          "song": "About a Girl"
+        },
+        {
+          "title": "Nevermind",
+          "year": 1991,
+          "label": "DGC",
+          "song": "Smells Like Teen Spirit"
+        },
+        {
+          "title": "Incesticide",
+          "year": 1992,
+          "label": "DGC",
+          "song": "Sliver"
+        },
+        {
+          "title": "In Utero",
+          "year": 1993,
+          "label": "DGC",
+          "song": "Heart-Shaped Box"
+        },
+        {
+          "title": "MTV Unplugged in New York",
+          "year": 1994,
+          "label": "DGC",
+          "song": "About a Girl (live)"
+        }
+      ]
+    }
+  },
+  "/feedback": {
+    "post": {
+      "accepted": true
+    }
+  }
+}
